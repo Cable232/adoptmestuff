@@ -2,7 +2,7 @@
 -- Make sure SERVER_URL and API_KEY match your 'discord-bot/config.json'.
 
 local SERVER_URL = "http://localhost:3000" -- Change to your VPS IP if running remotely
-local API_KEY = "API_KEY_V2"
+local API_KEY = "API_KEY_V205"
 local HEARTBEAT_INTERVAL = 5 -- Interval in seconds to poll for Discord commands (no embed sent)
 local STATS_LOG_INTERVAL = 300 -- Post a stats embed every 5 minutes (300 seconds)
 
